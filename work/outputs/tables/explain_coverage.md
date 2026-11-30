@@ -1,0 +1,7 @@
+| biến thể KG      |   n_recs |   k |   cov_le_1hop |   cov_le_2hop |   cov_le_3hop |   no_path |   avg_hops | quan hệ hay gặp trên đường giải thích                                                   |
+|:-----------------|---------:|----:|--------------:|--------------:|--------------:|----------:|-----------:|:----------------------------------------------------------------------------------------|
+| attr             |    10000 |  10 |        0.0000 |        0.8863 |        0.8863 |    0.1137 |     2.0000 | on_platform:8826, belongs_to:5980, produced_by:2778, price_range:142                    |
+| full             |    10000 |  10 |        0.5290 |        0.9525 |        0.9987 |    0.0013 |     1.5166 | also_bought:5958, on_platform:4096, produced_by:1886, belongs_to:1696, also_viewed:1342 |
+| attr_no_brand    |    10000 |  10 |        0.0000 |        0.7562 |        0.7562 |    0.2438 |     2.0000 | on_platform:9090, belongs_to:5616, price_range:418                                      |
+| attr_no_platform |    10000 |  10 |        0.0000 |        0.7644 |        0.7915 |    0.2085 |     2.0342 | belongs_to:10198, produced_by:5294, price_range:338, subcategory_of:271                 |
+| attr_no_category |    10000 |  10 |        0.0000 |        0.8501 |        0.8501 |    0.1499 |     2.0000 | on_platform:12466, produced_by:4254, price_range:282                                    |

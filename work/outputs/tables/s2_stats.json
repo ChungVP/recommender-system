@@ -1,0 +1,227 @@
+{
+  "meta_quality": {
+    "items": 12418,
+    "has_meta": 12405,
+    "brand_raw_nonempty": 12342,
+    "brand_with_by_prefix": 9839,
+    "brand_valid_after_clean": 12261,
+    "distinct_brand_raw": 1335,
+    "distinct_brand_clean": 1085,
+    "category_nonempty": 12305,
+    "category_with_html_junk": 9871,
+    "has_platform": 10117,
+    "price_raw_nonempty": 10504,
+    "price_valid": 2043,
+    "also_buy_nonempty": 10570,
+    "also_view_nonempty": 11498
+  },
+  "price_bin_edges": [
+    7.79,
+    16.99,
+    30.88,
+    68.98
+  ],
+  "variants": {
+    "full": [
+      "brand",
+      "platform",
+      "category",
+      "price",
+      "also_bought",
+      "also_viewed"
+    ],
+    "attr": [
+      "brand",
+      "platform",
+      "category",
+      "price"
+    ],
+    "attr_no_brand": [
+      "platform",
+      "category",
+      "price"
+    ],
+    "attr_no_platform": [
+      "brand",
+      "category",
+      "price"
+    ],
+    "attr_no_category": [
+      "brand",
+      "platform",
+      "price"
+    ],
+    "attr_no_price": [
+      "brand",
+      "platform",
+      "category"
+    ],
+    "attr_ab": [
+      "brand",
+      "platform",
+      "category",
+      "price",
+      "also_bought"
+    ],
+    "behavior": [
+      "also_bought",
+      "also_viewed"
+    ]
+  },
+  "kg_stats": [
+    {
+      "variant": "full",
+      "triples": 451758,
+      "entities": 13932,
+      "non_item_entities": 1514,
+      "relations": 7,
+      "items_with_edges_pct": 99.94,
+      "item_degree_mean": 69.74,
+      "item_degree_median": 46.0,
+      "item_degree_p90": 157.0,
+      "max_entity_degree": 2253,
+      "max_degree_entity": "plat::pc",
+      "n_also_bought": 244182,
+      "n_also_viewed": 170479,
+      "n_belongs_to": 12305,
+      "n_produced_by": 12261,
+      "n_on_platform": 10117,
+      "n_price_range": 2043,
+      "n_subcategory_of": 371,
+      "items_padded_self_loop": 7
+    },
+    {
+      "variant": "attr",
+      "triples": 37097,
+      "entities": 13932,
+      "non_item_entities": 1514,
+      "relations": 5,
+      "items_with_edges_pct": 99.85,
+      "item_degree_mean": 2.96,
+      "item_degree_median": 3.0,
+      "item_degree_p90": 4.0,
+      "max_entity_degree": 2253,
+      "max_degree_entity": "plat::pc",
+      "n_belongs_to": 12305,
+      "n_produced_by": 12261,
+      "n_on_platform": 10117,
+      "n_price_range": 2043,
+      "n_subcategory_of": 371,
+      "items_padded_self_loop": 19
+    },
+    {
+      "variant": "attr_no_brand",
+      "triples": 24836,
+      "entities": 12847,
+      "non_item_entities": 429,
+      "relations": 4,
+      "items_with_edges_pct": 99.68,
+      "item_degree_mean": 1.97,
+      "item_degree_median": 2.0,
+      "item_degree_p90": 3.0,
+      "max_entity_degree": 2253,
+      "max_degree_entity": "plat::pc",
+      "n_belongs_to": 12305,
+      "n_on_platform": 10117,
+      "n_price_range": 2043,
+      "n_subcategory_of": 371,
+      "items_padded_self_loop": 40
+    },
+    {
+      "variant": "attr_no_platform",
+      "triples": 26980,
+      "entities": 13896,
+      "non_item_entities": 1478,
+      "relations": 4,
+      "items_with_edges_pct": 99.85,
+      "item_degree_mean": 2.14,
+      "item_degree_median": 2.0,
+      "item_degree_p90": 3.0,
+      "max_entity_degree": 1688,
+      "max_degree_entity": "cat::pc>games",
+      "n_belongs_to": 12305,
+      "n_produced_by": 12261,
+      "n_price_range": 2043,
+      "n_subcategory_of": 371,
+      "items_padded_self_loop": 19
+    },
+    {
+      "variant": "attr_no_category",
+      "triples": 24421,
+      "entities": 13544,
+      "non_item_entities": 1126,
+      "relations": 3,
+      "items_with_edges_pct": 99.72,
+      "item_degree_mean": 1.97,
+      "item_degree_median": 2.0,
+      "item_degree_p90": 3.0,
+      "max_entity_degree": 2253,
+      "max_degree_entity": "plat::pc",
+      "n_produced_by": 12261,
+      "n_on_platform": 10117,
+      "n_price_range": 2043,
+      "items_padded_self_loop": 35
+    },
+    {
+      "variant": "attr_no_price",
+      "triples": 35054,
+      "entities": 13927,
+      "non_item_entities": 1509,
+      "relations": 4,
+      "items_with_edges_pct": 99.81,
+      "item_degree_mean": 2.79,
+      "item_degree_median": 3.0,
+      "item_degree_p90": 3.0,
+      "max_entity_degree": 2253,
+      "max_degree_entity": "plat::pc",
+      "n_belongs_to": 12305,
+      "n_produced_by": 12261,
+      "n_on_platform": 10117,
+      "n_subcategory_of": 371,
+      "items_padded_self_loop": 23
+    },
+    {
+      "variant": "attr_ab",
+      "triples": 281279,
+      "entities": 13932,
+      "non_item_entities": 1514,
+      "relations": 6,
+      "items_with_edges_pct": 99.93,
+      "item_degree_mean": 42.28,
+      "item_degree_median": 26.0,
+      "item_degree_p90": 100.0,
+      "max_entity_degree": 2253,
+      "max_degree_entity": "plat::pc",
+      "n_also_bought": 244182,
+      "n_belongs_to": 12305,
+      "n_produced_by": 12261,
+      "n_on_platform": 10117,
+      "n_price_range": 2043,
+      "n_subcategory_of": 371,
+      "items_padded_self_loop": 9
+    },
+    {
+      "variant": "behavior",
+      "triples": 414661,
+      "entities": 12418,
+      "non_item_entities": 0,
+      "relations": 2,
+      "items_with_edges_pct": 93.36,
+      "item_degree_mean": 66.78,
+      "item_degree_median": 43.0,
+      "item_degree_p90": 154.0,
+      "max_entity_degree": 1537,
+      "max_degree_entity": "item::B0000C7GHG",
+      "n_also_bought": 244182,
+      "n_also_viewed": 170479,
+      "items_padded_self_loop": 825
+    }
+  ],
+  "times_sec": {
+    "clean_meta": 19.619,
+    "build_triples": 27.143,
+    "write_parquet": 3.151,
+    "export_variants": 2.611,
+    "total": 59.643
+  }
+}

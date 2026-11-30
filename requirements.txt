@@ -1,0 +1,22 @@
+# Python 3.10 (conda env "kgrec"). torch cài riêng theo CUDA trong setup_env.ps1
+recbole==1.2.0
+numpy==1.26.4          # RecBole 1.2 chưa tương thích numpy 2
+scipy==1.11.4          # scipy >= 1.12 bỏ dok_matrix._update mà LightGCN/KGAT của RecBole dùng
+pandas==2.1.4
+pyspark>=4.0,<4.1      # Spark 4 hỗ trợ Java 17/21 (máy đang dùng JDK 21)
+pyarrow>=14
+pyyaml
+networkx
+matplotlib
+tabulate
+streamlit
+pyvis
+# phụ thuộc của RecBole
+kmeans-pytorch         # RecBole 1.2 import LDiffRec -> cần gói này dù không dùng
+colorlog==4.7.2
+colorama==0.4.4
+texttable
+thop
+tensorboard
+plotly
+scikit-learn

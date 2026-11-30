@@ -1,0 +1,15 @@
+# dữ liệu và sản phẩm trung gian (sinh lại bằng download_data.ps1 + run_all.ps1)
+work/raw/
+work/dataset/
+work/processed/
+work/spark_ckpt/
+work/bench/
+work/outputs/saved/
+work/outputs/emb/
+work/outputs/topk/
+work_synth/
+hadoop/
+__pycache__/
+log/
+log_tensorboard/
+saved/

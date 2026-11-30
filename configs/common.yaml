@@ -1,0 +1,35 @@
+# Cấu hình chung cho MỌI mô hình RecBole (đặt cùng giao thức đánh giá với ALS trong s4_spark_als.py)
+USER_ID_FIELD: user_id
+ITEM_ID_FIELD: item_id
+TIME_FIELD: timestamp
+field_separator: "\t"
+load_col:
+  inter: [user_id, item_id, timestamp]
+
+# Dùng đúng tập chia do Spark tạo (leave-one-out theo thời gian) -> RecBole không tự chia lại
+benchmark_filename: [train, valid, test]
+eval_args:
+  group_by: user
+  order: TO
+  mode: full            # xếp hạng trên TOÀN BỘ item, che item đã tương tác (train + valid khi test)
+
+metrics: [Recall, Precision, Hit, NDCG, MRR, ItemCoverage, AveragePopularity, GiniIndex]
+topk: [10, 20]
+valid_metric: NDCG@10
+metric_decimal_place: 5
+
+epochs: 300
+stopping_step: 10       # dừng sớm sau 10 lần đánh giá valid không cải thiện
+eval_step: 1
+train_batch_size: 2048
+eval_batch_size: 409600
+learning_rate: 0.001
+embedding_size: 64
+train_neg_sample_args:
+  distribution: uniform
+  sample_num: 1
+
+reproducibility: True
+show_progress: False
+save_dataset: False
+save_dataloaders: False

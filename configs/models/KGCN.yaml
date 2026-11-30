@@ -1,0 +1,12 @@
+# Mô hình chính. Theo bài gốc: K (neighbor_sample_size) = 4 hoặc 8, H (n_iter) = 1 hoặc 2
+embedding_size: 64
+aggregator: sum          # sum | concat | neighbor   (công thức 1.10–1.12)
+n_iter: 1                # H
+neighbor_sample_size: 8  # K
+reg_weight: 1.0e-07
+learning_rate: 0.001
+# Full-sort của KGCN tính biểu diễn item RIÊNG cho từng user -> rất tốn bộ nhớ:
+# số user mỗi batch = eval_batch_size // n_items. GPU 4GB: giữ nhỏ.
+eval_batch_size: 40000
+eval_step: 2
+stopping_step: 5

@@ -1,0 +1,4 @@
+embedding_size: 64
+kg_embedding_size: 64
+reg_weights: [1.0e-02, 1.0e-02]
+learning_rate: 0.001

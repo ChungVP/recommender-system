@@ -1,0 +1,29 @@
+label,nhóm item,số cặp test,hit@10
+ALS,head (20% item phổ biến),17779,0.10501153045728107
+CKE[attr],head (20% item phổ biến),17779,0.08408796895213454
+BPR,head (20% item phổ biến),17779,0.08127566229821699
+LightGCN,head (20% item phổ biến),17779,0.07610101805500871
+KGIN[attr],head (20% item phổ biến),17779,0.07446988019573654
+KGCN[full],head (20% item phổ biến),17779,0.05928342426458181
+KGCN[attr],head (20% item phổ biến),17779,0.058777209066876654
+KGCN[attr_no_platform],head (20% item phổ biến),17779,0.05489622588447044
+KGCN[attr_no_category],head (20% item phổ biến),17779,0.053771303222903424
+KGCN[attr]-concat,head (20% item phổ biến),17779,0.053602564823668375
+KGCN[attr_no_brand],head (20% item phổ biến),17779,0.053546318690590025
+RippleNet[attr],head (20% item phổ biến),17779,0.0457843523257776
+KGCN[attr]-neighbor,head (20% item phổ biến),17779,0.021935991900556836
+Pop,head (20% item phổ biến),17779,0.01889870071432589
+CKE[attr],tail (80% item ít phổ biến),15624,0.012800819252432157
+RippleNet[attr],tail (80% item ít phổ biến),15624,0.012800819252432157
+BPR,tail (80% item ít phổ biến),15624,0.012544802867383513
+KGIN[attr],tail (80% item ít phổ biến),15624,0.00972862263184844
+KGCN[full],tail (80% item ít phổ biến),15624,0.005312339989759345
+LightGCN,tail (80% item ít phổ biến),15624,0.004608294930875576
+KGCN[attr]-neighbor,tail (80% item ít phổ biến),15624,0.004480286738351254
+KGCN[attr_no_category],tail (80% item ít phổ biến),15624,0.0031362007168458782
+KGCN[attr_no_platform],tail (80% item ít phổ biến),15624,0.0030721966205837174
+ALS,tail (80% item ít phổ biến),15624,0.0030081925243215565
+KGCN[attr_no_brand],tail (80% item ít phổ biến),15624,0.002624167946748592
+KGCN[attr]-concat,tail (80% item ít phổ biến),15624,0.0024961597542242702
+KGCN[attr],tail (80% item ít phổ biến),15624,0.002240143369175627
+Pop,tail (80% item ít phổ biến),15624,0.0

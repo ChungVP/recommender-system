@@ -1,0 +1,118 @@
+{
+  "args": {
+    "ratings": "D:\\HK7\\BigData\\RS\\experiment\\work\\raw\\Video_Games.csv",
+    "kcore": "5",
+    "min_rating": "4.0",
+    "sample_frac": "1.0",
+    "scale_up": "1",
+    "master": "None",
+    "driver_memory": "None",
+    "bench_out": "None",
+    "seed": "42"
+  },
+  "steps": [
+    {
+      "step": "raw_clean",
+      "interactions": 2565349,
+      "users": 1540618,
+      "items": 71982,
+      "sparsity": 0.999977,
+      "avg_per_user": 1.67,
+      "avg_per_item": 35.64
+    },
+    {
+      "step": "dedupe",
+      "interactions": 2489395,
+      "users": 1540618,
+      "items": 71982,
+      "sparsity": 0.999978,
+      "avg_per_user": 1.62,
+      "avg_per_item": 34.58
+    },
+    {
+      "step": "implicit_pos",
+      "interactions": 1844700,
+      "users": 1169762,
+      "items": 64292,
+      "sparsity": 0.999975,
+      "avg_per_user": 1.58,
+      "avg_per_item": 28.69
+    },
+    {
+      "step": "5-core",
+      "interactions": 291946,
+      "users": 33621,
+      "items": 12455,
+      "sparsity": 0.999303,
+      "avg_per_user": 8.68,
+      "avg_per_item": 23.44
+    },
+    {
+      "step": "final_after_split",
+      "interactions": 291662,
+      "users": 33621,
+      "items": 12418,
+      "sparsity": 0.999301,
+      "avg_per_user": 8.67,
+      "avg_per_item": 23.49
+    }
+  ],
+  "kcore_history": [
+    {
+      "iter": 0,
+      "rows": 1844700
+    },
+    {
+      "iter": 1,
+      "rows": 326564
+    },
+    {
+      "iter": 2,
+      "rows": 296697
+    },
+    {
+      "iter": 3,
+      "rows": 292739
+    },
+    {
+      "iter": 4,
+      "rows": 292112
+    },
+    {
+      "iter": 5,
+      "rows": 292018
+    },
+    {
+      "iter": 6,
+      "rows": 291970
+    },
+    {
+      "iter": 7,
+      "rows": 291946
+    },
+    {
+      "iter": 8,
+      "rows": 291946
+    }
+  ],
+  "split_counts": {
+    "test": 33403,
+    "train": 224704,
+    "valid": 33555
+  },
+  "dropped_cold_eval_pairs": 284,
+  "recbole_files": {
+    "train": 224704,
+    "valid": 33555,
+    "test": 33403
+  },
+  "times_sec": {
+    "read_clean": 5.634,
+    "dedupe": 3.209,
+    "implicit": 0.509,
+    "kcore": 31.397,
+    "split": 5.95,
+    "write": 3.853,
+    "total": 66.782
+  }
+}
